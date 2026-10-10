@@ -1,1 +1,19 @@
+# Comment Line
+
+
+"""
+Multi - Line comment
+
+"""
+
+#Print a statement
+print("welcome to python")
+
+# assign  text value to variable and print version
+my_text = "Welcome to python"
+print(my_text)
+
+#string formatting
+my_name = "Garrison Yang"
+print(f" Hello {my_name}, welcome to python")
 
