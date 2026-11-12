@@ -1,1 +1,1 @@
-initial commit 
+# Syntra Python Learning Journey
